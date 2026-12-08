@@ -681,5 +681,19 @@
     "substackUrl": "",
     "mediumUrl": "",
     "linkedinUrl": ""
+  },
+  {
+    "pautaId": 50,
+    "tema": "Como implantar uma rotina de zeladoria do zero",
+    "categoriaSlug": "zeladoria",
+    "slug": "implantando-uma-rotina-de-zeladoria-passo-a-passo-para-iniciantes",
+    "blogUrl": "https://protecaoeseguranca.com.br/blog/implantando-uma-rotina-de-zeladoria-passo-a-passo-para-iniciantes.html",
+    "longformFile": "content-externo/implantando-uma-rotina-de-zeladoria-passo-a-passo-para-iniciantes.txt",
+    "driveUrl": "https://docs.google.com/document/d/1nr-b6Wi04-ppF7HTFRvbp5FzXk3Lay2JbQH_Ipxj2bU/edit?usp=drivesdk",
+    "geradoEm": "2026-12-08",
+    "status": "gerado",
+    "substackUrl": "",
+    "mediumUrl": "",
+    "linkedinUrl": ""
   }
 ]
