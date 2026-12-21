@@ -737,5 +737,19 @@
     "substackUrl": "",
     "mediumUrl": "",
     "linkedinUrl": ""
+  },
+  {
+    "pautaId": 54,
+    "tema": "Como áreas externas impactam a percepção do cliente",
+    "categoriaSlug": "jardinagem",
+    "slug": "como-areas-externas-impactam-a-percepcao-do-cliente",
+    "blogUrl": "https://protecaoeseguranca.com.br/blog/como-areas-externas-impactam-a-percepcao-do-cliente.html",
+    "longformFile": "content-externo/como-areas-externas-impactam-a-percepcao-do-cliente.txt",
+    "driveUrl": "https://docs.google.com/document/d/1seT3WOcdoG35IR-MKffXNeWjDwlJs-1hssjufLcaAyw/edit?usp=drivesdk",
+    "geradoEm": "2026-12-21",
+    "status": "gerado",
+    "substackUrl": "",
+    "mediumUrl": "",
+    "linkedinUrl": ""
   }
 ]
